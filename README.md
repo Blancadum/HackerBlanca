@@ -352,6 +352,28 @@ Monto > saldo   → "💸 No tienes dinero suficiente"
 
 ---
 
+## 🧪 Pruebas Unitarias (JUnit + JaCoCo)
+
+El proyecto incluye pruebas unitarias automáticas. Para ejecutarlas:
+
+```bash
+# Ejecutar todas las pruebas
+mvn clean test
+
+# Ver reporte de cobertura
+# Se genera en: target/site/jacoco/index.html
+```
+
+**Qué se prueba:**
+- ✅ Clase `Cuenta` → ~10 tests
+- ✅ Clase `SistemaSeguridad` → ~16 tests
+- ✅ Clase `EasterEggs` → ~14 tests
+- ✅ Clase `Cajero` → ~16 tests
+
+**Cobertura esperada:** 85%+
+
+---
+
 **¡A implementar el cajero más seguro del planeta!** 🔐
 
 Empezando por: crear `Cuenta.java`
